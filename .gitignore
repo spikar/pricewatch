@@ -1,0 +1,14 @@
+# API credentials
+.env
+.env.*
+!.env.example
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local results and temporary files
+.DS_Store
